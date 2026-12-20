@@ -111,4 +111,4 @@ Flask API  (Gunicorn :5000)
 
 ## License
 
-MIT
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)
